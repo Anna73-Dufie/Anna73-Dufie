@@ -6,26 +6,46 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?logo=postgresql&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoft-excel&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?logo=microsoft-office&logoColor=white)
 ![SPSS](https://img.shields.io/badge/SPSS-1E90FF?logo=ibm&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?logo=microsoft-office&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?logo=google&logoColor=white)
 
 ---
 
 ## 👩🏾‍💻 About Me
-I’m a **Data Analyst** skilled in leveraging **Power BI, Excel, SQL, and Python** to convert raw data into strategic insights that drive impactful decision-making.  
-I specialize in creating dynamic dashboards, optimizing queries, and automating workflows to enhance efficiency.  
-With experience in marketing, research, and business intelligence, I transform data into clear, visual narratives that empower strategic planning and execution.  
+I’m **Anna Dufie Afriyie**, a **Data Analyst and Marketing Intelligence Professional** who transforms raw datasets into business insights that drive growth and innovation.  
+
+I leverage **Power BI, Excel, SQL, and Python** to collect, clean, and visualize data—turning complex information into clear, actionable strategies for both corporate and research contexts.  
+My background bridges **data analytics**, **marketing strategy**, and **business research**, enabling me to tell data-driven stories that support executive decisions and performance improvement.  
+
+I’m deeply passionate about using analytics to:  
+✅ Improve organizational efficiency  
+✅ Strengthen customer engagement  
+✅ Drive informed, evidence-based strategies  
+
+---
+
+## 📊 Data Analytics Skills
+| Category | Skills & Techniques |
+|-----------|--------------------|
+| **Data Cleaning & Preparation** | Handling missing data, outlier detection, formatting & transformation (Excel, Python Pandas, Power Query) |
+| **Data Analysis & Visualization** | Power BI dashboards, DAX modeling, KPI tracking, trend forecasting |
+| **Statistical Analysis** | Regression, correlation, significance testing (SPSS, Excel, Python) |
+| **Database Management** | SQL queries, joins, normalization, indexing, data validation |
+| **Business Reporting** | Automated reports, performance dashboards, executive summaries |
+| **Automation & Tools** | VBA macros, workflow optimization, data entry automation |
+| **Research Analytics** | Survey design, market insights, qualitative/quantitative reporting |
 
 ---
 
 ## 🧠 Core Competencies
-- Data Cleaning & Preparation (Excel | Python | SQL)  
-- Data Visualization & Reporting (Power BI | Excel Dashboards)  
-- Market & Business Research  
-- Predictive & Statistical Analysis  
-- Workflow Automation (VBA | Power Query)  
-- Academic & Business Research Support  
-- Administrative Coordination & Client Relations  
+- Data-Driven Decision Support  
+- Business Intelligence (BI) Development  
+- Market Research & Trend Analysis  
+- Strategic Planning & Data Storytelling  
+- Workflow Automation & Process Optimization  
+- Executive Reporting & Dashboard Design  
+- Research Communication & Documentation  
 
 ---
 
@@ -33,63 +53,76 @@ With experience in marketing, research, and business intelligence, I transform d
 
 ### 🏠 Virtual Assistant (Trial)  
 **Horton Retreats – USA (Remote)** | *September 2025 – September 2025*  
-- Conducted **lead generation** to identify potential event models and collaborators.  
-- Reviewed **Instagram and business pages** to assess brand fit and classify candidates.  
-- Managed accurate data entry using **Google Sheets and Airtable**.  
-- Delivered top-quality research and tagging within the one-month trial period.
+- Supported lead generation through social media and brand research for a U.S.-based hospitality firm.  
+- Analyzed and classified **50+ Instagram profiles and business accounts** for partnership suitability.  
+- Ensured accurate tagging and documentation using **Google Sheets and Airtable**.  
+- Delivered reports with **100% accuracy and on-time completion** during a one-month trial.  
 
 ---
 
 ### 🌐 Freelance Researcher & Online Business Owner  
 **Alethia Group of Companies** | *November 2022 – Present (Remote)*  
-- Founded a digital research and analytics consultancy serving **100+ global clients**.  
-- Conduct **academic and business research**, data analysis, and report writing.  
-- Advise startups and SMEs on **market entry, brand positioning, and digital marketing**.  
-- Introduced automation workflows, improving turnaround time by **40%**.  
-- Achieved **90% client satisfaction** from structured feedback surveys.
+- Founded a research & analytics consultancy delivering academic and business insights to **100+ clients globally**.  
+- Designed **data dashboards and survey analyses** to guide policy and business planning.  
+- Delivered structured reports using **Power BI, Excel, and SPSS** to enhance research clarity.  
+- Introduced automation and virtual assistants, reducing turnaround time by **40%**.  
+- Achieved a **90%+ client satisfaction rate** through consistent delivery and follow-up.  
 
 ---
 
 ### 🏢 Research Assistant (Contract)  
 **TDC Ghana Ltd – Corporate Planning & Research Dept.** | *November 2021 – March 2025 (Accra)*  
-- Managed **5+ internal research projects**, delivering insights that guided strategic decisions.  
-- Supported **three new corporate initiatives** with analytical insights.  
-- Co-developed the **2024 AGM brochure** distributed to 50+ stakeholders.  
-- Produced **monthly briefs and annual reports** used in 60% of leadership decisions.  
-- Led a **mental-health awareness project** reaching 250 employees (70% improvement).  
+- Managed **5+ internal research projects**, shaping organizational strategies through data analytics.  
+- Delivered **market and housing trend reports** that informed 3 major project launches.  
+- Co-developed the **2024 AGM Brochure**, distributed to over 50 stakeholders.  
+- Conducted **employee satisfaction and mental health studies**, improving workplace well-being by **70%**.  
+- Authored **12+ monthly research briefs** supporting executive decisions across departments.  
 
 ---
 
 ## 🎓 Education & Certifications
-- 🎓 **MSc Communications & International Marketing** — *KNUST, Ghana*  
-- 🎓 **BA Economics & Sociology** — *University of Cape Coast*  
-- 🎓 **Data Analytics Fellowship (Excel, Power BI, SQL, Python)** — *Blossom Academy*  
-- 📜 **DataCamp Certificates:**  
-  Intro to SQL | Data Visualization in Power BI | Intro to DAX | Data Modeling in Power BI | Data Analysis in Excel | Intro to Excel  
-- 📜 **Certificate of Achievement** — Congnornise Infotech (CR1T11CTF044)
+🎓 **MSc Communications & International Marketing** — *Kwame Nkrumah University of Science & Technology (KNUST)*  
+🎓 **BA Economics & Sociology** — *University of Cape Coast (UCC)*  
+🎓 **Data Analytics Fellowship (Excel, Power BI, SQL, Python)** — *Blossom Academy*  
+📜 **DataCamp Certificates:** Intro to SQL • Data Visualization in Power BI • Intro to DAX • Data Modeling • Data Analysis in Excel • Intro to Excel  
+📜 **Certificate of Achievement** — *Congnornise Infotech (CR1T11CTF044)*  
 
 ---
 
 ## 🧩 Featured Projects
+
 | Project | Description | Tools |
 |----------|--------------|--------|
-| [**USA-Shootings**](https://github.com/Anna73-Dufie/USA-SHOOTINGS-) | Interactive Power BI dashboard analyzing U.S. shooting incidents — totals, fatalities, injuries, locations, and trends over time. Filters by state, year, and type to reveal hotspots and patterns. | Power BI |
-| [**Famous People in the Entertainment Industry**](https://github.com/Anna73-Dufie/FAMOUS-PEOPLE-IN-THE-ENTERTAINMENT-INDUSTRY) | Power BI dashboard profiling celebrities in music and film. Visualizes awards, career highlights, and achievements through dynamic visuals and filters. | Power BI |
-| [**Power BI – Life Expectancy Dashboard**](https://github.com/Anna73-Dufie/POWER-BI-) | Global data visualization showing **life expectancy trends** using WHO data. Tracks patterns across countries and regions for comparative analysis. | Power BI |
+| [**USA-Shootings**](https://github.com/Anna73-Dufie/USA-SHOOTINGS-) | An interactive Power BI dashboard analyzing U.S. shooting incidents—totals, fatalities, and injuries. Features filters by state, year, and type to detect patterns and hotspots. | Power BI |
+| [**Famous People in the Entertainment Industry**](https://github.com/Anna73-Dufie/FAMOUS-PEOPLE-IN-THE-ENTERTAINMENT-INDUSTRY) | Power BI dashboard profiling global entertainment figures. Tracks career milestones, awards, and achievements through dynamic visuals. | Power BI |
+| [**Power BI – Life Expectancy Dashboard**](https://github.com/Anna73-Dufie/POWER-BI-) | Visualization of global life expectancy trends using WHO data. Highlights disparities across regions and countries. | Power BI |
+| **Superstore Data Analysis** | Applied CRISP-DM methodology to analyze sales and profitability data. Generated actionable insights to improve marketing outcomes. | Power BI, Excel |
+| **Cohort & Customer Segmentation** | Segmented customers based on behavior and time to improve retention and marketing performance. | Python, Power BI |
+| **Educative Courses Capstone** | Used DAX and Excel pivots to evaluate course performance and recommend revenue-boosting strategies. | Power BI, Excel |
 
 ---
 
-## ⚙️ Tech Stack
-**Visualization Tools:** Power BI, Excel  
+## ⚙️ Technical Stack
+**Data Visualization:** Power BI, Excel  
 **Programming Languages:** Python, SQL  
 **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn  
-**Other Software:** SPSS, MS Office, Canva, Google Workspace  
+**Analytics Tools:** SPSS, DAX, Power Query, Power Pivot  
+**Productivity Tools:** MS Office Suite, Canva, Google Workspace  
+
+---
+
+## 📈 Key Accomplishments
+✅ Designed & delivered **5+ Power BI dashboards** adopted for internal and freelance projects.  
+✅ Developed **automated client onboarding workflows**, cutting delivery time by 40%.  
+✅ Supported the creation of **TDC Ghana’s 2024 AGM Brochure**, enhancing stakeholder engagement.  
+✅ Founded **Alethia Group**, supporting 100+ clients across research and analytics fields.  
+✅ Nominated as **Top Data Analyst 2025** for outstanding performance.  
 
 ---
 
 ## 📫 Contact
 📧 **Email:** [annaafriyie73@gmail.com](mailto:annaafriyie73@gmail.com)  
-🔗 **LinkedIn:** [linkedin.com/in/annadufieafriyie](https://www.linkedin.com/in/annadufieafriyie/)  
+🔗 **LinkedIn:** [linkedin.com/in/annadufieafriyie](https://linkedin.com/in/annadufieafriyie)  
 🌐 **GitHub:** [github.com/Anna73-Dufie](https://github.com/Anna73-Dufie)  
 📍 Ghana | 🌎 Open to Remote & Freelance Projects  
 
