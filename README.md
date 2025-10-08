@@ -124,6 +124,8 @@ I’m deeply passionate about using analytics to:
 📧 **Email:** [annaafriyie73@gmail.com](mailto:annaafriyie73@gmail.com)  
 🔗 **LinkedIn:** [linkedin.com/in/annadufieafriyie](https://linkedin.com/in/annadufieafriyie)  
 🌐 **GitHub:** [github.com/Anna73-Dufie](https://github.com/Anna73-Dufie)  
+💼 **Upwork:** [upwork.com/freelancers/~014bb7472a4714bd07](https://www.upwork.com/freelancers/~014bb7472a4714bd07)  
+
 📍 Ghana | 🌎 Open to Remote & Freelance Projects  
 
 ---
