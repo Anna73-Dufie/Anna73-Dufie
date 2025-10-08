@@ -1,3 +1,5 @@
+<img src="A_professional_digital_banner_showcases_Anna_Dufie.png" alt="Anna Dufie Afriyie Banner" width="100%">
+
 # 💼 ANNA DUFIE AFRIYIE  
 ### DATA ANALYST | MARKETING & BUSINESS INTELLIGENCE | VIRTUAL ASSISTANT  
 
